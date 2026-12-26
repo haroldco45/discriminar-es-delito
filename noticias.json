@@ -1,11 +1,17 @@
 {
- "actualizado": "2026-12-25T20:56:44-05:00",
+ "actualizado": "2026-12-26T03:06:26-05:00",
  "noticias": [
   {
    "titulo": "Más doloroso de lo que se imaginaba: se conoce duro diagnóstico médico de la patrullera a la que obligaron a peinarse",
    "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPNEZFZVBmTUJOVm9aZ3J4cXNJWGY5c2Q5MW9LOVVXVzNKRUhJMmNXSXFscnVyTHUwZnptSFROcEo4WkxDSVBRWkFZa1M3VjZxb3k4ZTlUTWIxbjNaRzRGVmpjbUJGZ0lJZ1ZkQ1hCUzdMLWFzNXJKTHVFTy1saHFyMmFwLXFyV1h2OVpLOVBldWFvR3czOHBlOHVkOTY0SUdfdkMtTVhhVURzMUVRVWhVaVJzZEc2Z0Z6NzUwamlvQlJqODBOSndBc3U4b0VadHJkWGkxQUNmTDR2b1dCdjBmMHdNR2hVZlUtRlV2bk1va29uZVI0b0syYkhn?oc=5",
    "fuente": "RED+ Noticias",
    "fecha": "2026-12-24T08:56:30-05:00"
+  },
+  {
+   "titulo": "Congresista denunció presunto racismo tras condena a patrullera de Quibdó y anunció acciones ante la justicia",
+   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPSnNtRk9pZDd5V0hQTF9RUE1PbGZ3Wm9EVVBWQWpJclNyS2RlN2VhUEZLZUtBeDVIRTVJNlNsMUlnYXFJNWNTREhSWm43dml0OXc2WkJ3Qld0aDROajhpQ1hxbi14OUVqMS00X01TS0pyX0hYTkpwY0pLRENjQ2Z6V2E5T09nak5mT2ZWQjdtcHJwNFktMVBPazM3Z3BXdjc4S19JSWRVaHZ6YXJCVFpsRHU1cDBMMENhQ0VPdk1pZEdlcU8wSmdaa2RCaXMtZ0MxeWk1Nktlb2lTXzc5TkREZWhEX0FTbmhZMG4tTw?oc=5",
+   "fuente": "Publimetro Colombia",
+   "fecha": "2026-12-23T12:49:22-05:00"
   },
   {
    "titulo": "No era como se creía: Mayor de la Policía que obligó a patrullera a peinarse corrió con la misma suerte",
@@ -140,6 +146,12 @@
    "fecha": "2026-12-04T03:00:00-05:00"
   },
   {
+   "titulo": "Lo trasladarían de EPS: Ministerio de Salud define reglas para miles de afiliados ante compleja situación en Colombia",
+   "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNZUFpRzlhWFE0TXJQTWxrRFVMUW82RlQwVmdWMUV0YjgxSjNSYWtOTUdGWjdQbmVXRVR2NnFmalVaZ25FV0JIZkE1OVlwYXNXNG8zSWpmZzlZLVpwcGxydWsxSl9QQktEWTZxVlp1TEN6bmVPbGR3Qm1sbTg4M0VxWUk3a3pQRWNoU3duQ1E5aUVId1lQMWxob0dKVzBCOU10NTh1MjVzZ25aejR4a3c3cWhWMGMtUy1xLUtQWmQxZ2xaYU55Q0ZnUUlXdVV0bnREWXN6UktfNWh0ZnhiTHp2NTF0dWZldnp5bjIzenBoaTJUZ2hRLS1zQXJIQUpDY2FQbFQ4MUxB?oc=5",
+   "fuente": "RED+ Noticias",
+   "fecha": "2026-12-04T03:00:00-05:00"
+  },
+  {
    "titulo": "Hombre acusado de racismo en Cali ofrecerá disculpas",
    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFAwQkg4b0lhMzJrUzdDTUR2NWNIcnR2QzdqalhET0I1dmJPdDJJOUNkRFQzaUVseHlPNlM3WldpdkdRNkJpVXBGNHZZTXd1RlUxRjJybS1jVUtxdkFzcVNmby1QTTRqbjNLWUdUdUhFdDAyVkZEOGZTTUZqUk42Zw?oc=5",
    "fuente": "Estrella Digital Colombia",
@@ -174,6 +186,12 @@
    "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPVEU3WHowaGRMcmZ4a0UxSkU2UjRyZWFkWVZIWnI5RVNLSEN4TWt3N2gtSzVzVHc0bGlqRkx3ZmxUbjNUWGlCRHliRGR5dmdxbTZzUW5DNHNINWZsZ2FYdTNfYjJKQzNuN1pUR0xMTzZjeEczUTRLUU1UR3JZVGpRTUEwWjhfWk43d2hMNTVSVUF2emVTdV9VektjRVFrdHJRYlJvTFNOcnd1RXYtOU1kYUg0TVROQmQzOWRZWElNcDJKTEtKYXRiN2JmNkpRR01fbUpjMnVtbzNQWWlMTnFQR0ZmOWxTaXUxdElUSHNseXRGMGg2cTBaLWc4c2FVaWdkdjJweGFXRlNVb2tSQ3JyN05XanfSAZoCQVVfeXFMTXpWckxFUjh6S01UNngzZDZua2tMdGxfSUhnTXNxTVF0RUZkN0JlbTlybUdZbGdpXzdsVHZpM0FFWWsyVUR2RmlVb3BlMFR3TXhoMkYtZHlJclV1bzFDclcxNE95czYwcHBqVkpWN0lscFhSeUlURllRcWU1bENhNXVFVXpZUUZFTGVkRURVLWhMOFZyOWRnNFdITDEzU0lKUHlvMlJHSi1TNWVxT19WVV9reUxvOEpmMUFuRjhsOXhIaW5TMk5WTU5JSXcydmxDZWJVTlVSV3R5X2ZobzZFQ1FpUFI0Qm1mYWxLNF9RaFF6NVR5dDVpUHo0TGF5Ml9CcTBRM2w3TnM3bUlOOVdDeFJPaXByd2tnWTNn?oc=5",
    "fuente": "El Tiempo",
    "fecha": "2026-12-03T03:00:00-05:00"
+  },
+  {
+   "titulo": "Millonarios ya tendría registros biométricos para identificar al hincha que atacó a Dany Rosero; Alcaldía espera pronunciamiento de la Fiscalía",
+   "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNUXNHWEFDMGVhTlRUVHFySEdFYU12S2pLVkRCT2xsbnZ0ZmF5MHhzRmVJZUc0c3JaRFYtdTgzRHczOGdpRHNlRm9WcF9faXZFdENOMkRleWpPY0NybkszRnpKS3QwTFRzUHUxUnU1QzlaSE1SNXlVS05fM1p6ZV9PUzdDMm1NOUtTSDJQU3NCNldjd2padlZqUUNvVDZpbkgtd2JhSlVGRWJYa1E4NnpMMGZMQ0ZBSmJvMlc4UFEzWk5sczBwZ0NhRk5lWWZqdjlWRTJfWmplMG12LXRDMUZYam1Camo0TjFxTE12Q2NEZmswQ1luMnI4TTVkSXpEczgxSWNlVFJSM1RZendndmZB?oc=5",
+   "fuente": "El Tiempo",
+   "fecha": "2026-12-01T03:00:00-05:00"
   },
   {
    "titulo": "Dimayor rechazó los actos de racismo durante el partido de Millonarios y América de Cali",
@@ -222,24 +240,6 @@
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNmQ2VjJ1N01yV1RrT0FXTnVvRlNiV3NLMTFPLU1RUllUeWZjMlViTmxnRkxMbm94U2tYeWNXRTJadDd6Qko1UF9vS0MzeDF4a0IzeEFLLTVZaEJ6UG1qRzhSVThEWWF5UWJibTVrSlFlN2tKRXlCcGdubXNlb0xpNlViLU9yTVJlMkNzVlY0M2lQTGFQWUFUdXNXUUhESUdSLXAtOFE5ZUM3eTJIMExOM3M0NVlEVGo0?oc=5",
    "fuente": "Periodismo Público",
    "fecha": "2026-11-28T15:20:10-05:00"
-  },
-  {
-   "titulo": "Las posibles sanciones para el hincha de Millonarios que agredió a Dany Rosero, de América",
-   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQVHVheXAtRTlnSTlLRUNNcUFZOEctNmIybjFCQWQ5Q1l6X2dfN1QzUTFpdVR3ZXhPd2VINkdkckhLRGdRTVVNWUF5dV9TeHlsLWFBVVlkMVI5RlJMZkl2b1VoR3V5cmxGUnlTc3FoWlJ4OXlhYXhUOGVqbGtPcHhBYVhDeDR5dnlPbWQ4TWkxT2wwZFAzTGlweGJGTE4zUEdlMi1HeEh0c3QwdlBReXZLWjJGN1VmcjBDcUQ5UjhUSi1Fa1h6aE16MXB6eWJOa190aHlEM29vejBtbXVrNkHSAd4BQVVfeXFMTnh6ZnN6VmF2ZGVQcEx1YTF2eVJWQnBXZWxtSDYyNS1feDRnajZjRmdJNDcxUTJsb012dHlYaVJEOXVaR1FpRmRpU0RzbVdoLTMzRzR3MHhnN2xDYWJCREZCNXBHU0lKMzRVbUdSdmhxVXNDVm1xZFVKU3RxLVk2MmJmUFYzVFRpdFM4a3Z6WWU5bDBkcTJ6ZU1Vc3YzbjlhVHNxQTFtd19leVZOWDduUlZqcEZPX19KTWVtZURFX2ZoQ0VZY3NMLXFJeDcwOWJ1TjVtVkdvdWVCck1vUUtn?oc=5",
-   "fuente": "Deportes RCN",
-   "fecha": "2026-11-28T14:20:20-05:00"
-  },
-  {
-   "titulo": "Distrito se pronunció sobre los actos de racismo contra Dany Rosero en El Campín: “En Colombia puede constituir delito”",
-   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOb2xCMDJNWkJUZXVpZjByS3ZyUEJ2VGEwR1ViVXZtVG84ejZfVmFKTkdyazdSbGY3QzZ6cDRLR0ppVGIxOWphY2xJT01SRnk3MEoyWjNsNWxKcXhab0RvZGN2Q0swcmZTT3pxaGpPcGI1SEhUUWI1ZzMtZ0tKd0FVOFptWi1fMlJkejlUaFNkOVp4WEJDWGw5WDZGV05jcmMxWFR6Qk1pY2d6a0JrdU03cExHeERCMDJCNjNiTjlhYS1LRjZtMlNNVHAtUXM0Z3ZXZW5rTlFaSzlvT0Y2R1pJWEtHd2xiLUYtS1NLSW0xMGQwRHpvblBFSNIB_gFBVV95cUxNWGVlakJTTWVmTEYxWkFya0dfMGtUVGFlVmFLQ2pwWThfYnB2U29EdXRVTGxkTlphaW1CY0d3LTFMNFZ1VGVkTDV1OG92NVhpd3dWZldGUGFZQ0FTUExrSncxd2x6UWgzTGFQNUNRRHA5RXlNejJwdzllalJSM3FjVUpEbksyMjBWbHE0cU1KakZDS0ZpSk9hSjdZbFJHdDB2U0ltMTdjR0txZHpPaHVwRHJWejhKYWsyUzI4UnR5WDB2OEhuWW5jbDNQYUwtUC1JV0djM0pSc0t3TXd1MHRsSjI4WlVSSFptVXhMMmxJQ2laWkQ0RUZYSGFUblFkdw?oc=5",
-   "fuente": "Revista Semana",
-   "fecha": "2026-11-28T13:00:33-05:00"
-  },
-  {
-   "titulo": "Video | Un acto de racismo empaña el duelo entre América de Cali y Millonarios en Colombia",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOcTk2ZlA3YnFmeFBjamFLbnloSzJKUzVaVUhWWXIzZzZ6X1d5bHZQYWtPRnBzcUIycE1za1d6Tkctb1U4cGdqcVJXbmEyUDMwbmZPRlZoWXF1NHlGeWRtVXMwMDBnTHVrVTkyemF0ZVRDQm92UkQ2djZvbUdmUlFDV2lzcnV0eGFCOENmdUVsc3pZUXkxcy1BSGxoM08?oc=5",
-   "fuente": "El Comercio",
-   "fecha": "2026-11-28T12:23:09-05:00"
   }
  ]
 }
