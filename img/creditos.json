@@ -1,8 +1,15 @@
 {
- "fecha": "2027-01-01T04:58:24-05:00",
+ "fecha": "2027-01-01T22:34:27-05:00",
  "fotos": [
   {
    "archivo": "img/foto-1.jpg",
+   "titulo": "Afro Colombianos by Maria Claudia.jpg",
+   "autor": "Maria Claudia from Colombia",
+   "licencia": "CC BY-SA 2.0",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Afro_Colombianos_by_Maria_Claudia.jpg"
+  },
+  {
+   "archivo": "img/foto-2.jpg",
    "titulo": "Panorámica - Cali - Valle del Cauca - Colombia.jpg",
    "autor": "Neoredacturus",
    "licencia": "CC BY-SA 4.0",
