@@ -1,5 +1,5 @@
 {
- "fecha": "2027-01-01T22:34:27-05:00",
+ "fecha": "2027-01-02T12:16:56-05:00",
  "fotos": [
   {
    "archivo": "img/foto-1.jpg",
@@ -10,10 +10,10 @@
   },
   {
    "archivo": "img/foto-2.jpg",
-   "titulo": "Panorámica - Cali - Valle del Cauca - Colombia.jpg",
-   "autor": "Neoredacturus",
-   "licencia": "CC BY-SA 4.0",
-   "fuente": "https://commons.wikimedia.org/wiki/File:Panor%C3%A1mica_-_Cali_-_Valle_del_Cauca_-_Colombia.jpg"
+   "titulo": "Mural en homenaje a Jilmar “El Mello” – AfroUdeA, bloque 2, Universidad de Antioquia 02.jpg",
+   "autor": "Laollietopia",
+   "licencia": "CC0",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Mural_en_homenaje_a_Jilmar_%E2%80%9CEl_Mello%E2%80%9D_%E2%80%93_AfroUdeA,_bloque_2,_Universidad_de_Antioquia_02.jpg"
   }
  ]
 }
